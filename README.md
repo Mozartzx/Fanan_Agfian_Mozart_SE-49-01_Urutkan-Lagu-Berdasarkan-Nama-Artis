@@ -9,7 +9,7 @@ Tugas Besar Analisis Kompleksitas Algoritma (CAK2BAB2) · SE-49-01 · Topik 3
 | Nama lengkap | NIM | Peran |
 | --- | --- | --- |
 | Fanan Agfian Mozart | 103022530026 | Ketua |
-| Alvin Bagaskara | Belum tercantum di Excel kelas | Anggota |
+| Alvin Bagaskara | - | Anggota |
 
 ## Studi kasus
 
